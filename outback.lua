@@ -185,6 +185,12 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 4, y = pos.y - 0, z = pos.z - 4}, modpath.."/schematics/naturalbiomes_outback_tree1_0_90.mts", "0", nil, false)
 end 
 
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:outback_sapling", grow_new_outback_tree, "soil"},
+})
+end
+
 -- outback trunk
 minetest.register_node("naturalbiomes:outback_trunk", {
 	description = S("Outback Eucalyptus Trunk"),
@@ -375,6 +381,12 @@ local function grow_new_outback_bush(pos)
 minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 2, y = pos.y - 0, z = pos.z - 2}, modpath.."/schematics/naturalbiomes_outback_bush_small2_0_270.mts", "0", nil, false)
 end 
+
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:outback_bush_sapling", grow_new_outback_bush, "soil"},
+})
+end
 
 minetest.register_node("naturalbiomes:outback_bush_stem", {
 	description = S("Outback Bush Stem"),
@@ -696,3 +708,8 @@ minetest.register_node("naturalbiomes:outback_rockformation1", {
 	sounds = default.node_sound_stone_defaults(),
 })
 
+if minetest.get_modpath("bonemeal") then
+	bonemeal:add_deco({
+		{"naturalbiomes:outback_litter", {"naturalbiomes:outback_grass", "naturalbiomes:outback_grass2", "naturalbiomes:outback_grass3", "naturalbiomes:outback_grass4", "naturalbiomes:outback_grass5", "naturalbiomes:outback_grass6"}, {}}
+	})
+end

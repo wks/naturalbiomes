@@ -129,6 +129,12 @@ minetest.remove_node(pos)
 
 end
 
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:alder_sapling", grow_new_alder_tree, "soil"},
+})
+end
+
 -- alder trunk
 minetest.register_node("naturalbiomes:alder_trunk", {
 	description = S("Alder Trunk"),
@@ -608,6 +614,12 @@ minetest.register_node("naturalbiomes:alderswamp_brownreed", {
 		    fixed = {-4 / 16, -0.5, -4 / 16, 4 / 16, 0.0, 4 / 16},
 	    },
     })
+
+if minetest.get_modpath("bonemeal") then
+	bonemeal:add_deco({
+		{"naturalbiomes:alderswamp_litter", {"naturalbiomes:alderswamp_brownreed", "naturalbiomes:alderswamp_yellowflower", "naturalbiomes:alderswamp_reed", "naturalbiomes:alderswamp_reed2", "naturalbiomes:alderswamp_reed3"}, {}}
+	})
+end
 
 		minetest.register_decoration({
 			deco_type = "simple",

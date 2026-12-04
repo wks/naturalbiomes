@@ -116,6 +116,11 @@ minetest.remove_node(pos)
 
 end
 
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:acacia_sapling", grow_new_acacia_tree, "soil"},
+})
+end
 
 -- acacia trunk
 minetest.register_node("naturalbiomes:acacia_trunk", {
@@ -588,3 +593,9 @@ minetest.register_node("naturalbiomes:savanna_grass3", {
 		flags = "place_center_x, place_center_z",
 		rotation = "random",
 	})
+
+if minetest.get_modpath("bonemeal") then
+	bonemeal:add_deco({
+		{"naturalbiomes:savannalitter", {"naturalbiomes:savannagrass", "naturalbiomes:savannagrasssmall", "naturalbiomes:savanna_flowergrass", "naturalbiomes:savanna_grass2", "naturalbiomes:savanna_grass3"}, {}}
+	})
+end

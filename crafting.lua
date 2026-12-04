@@ -13,7 +13,7 @@ local S = minetest.get_translator("naturalbiomes")
     stairs.register_stair_and_slab(
       "naturalbiomes_alpine_rock_brick",
       "naturalbiomes:alpine_brick",
-      {cracky = 1, oddly_breakable_by_hand = 0, flammable = 0},
+      {cracky = 2, oddly_breakable_by_hand = 0, flammable = 0},
       {"naturalbiomes_alpine_rock_brick.png"},
       S("Alpine Brick Stair"),
       S("Alpine Brick Slab"),
@@ -24,7 +24,7 @@ local S = minetest.get_translator("naturalbiomes")
     --[[stairs.register_stair_and_slab( -- bamboo is disabled
       "naturalbiomes_bambooforest_rock_brick",
       "naturalbiomes:bamboo_brick",
-      {cracky = 1, oddly_breakable_by_hand = 0, flammable = 0},
+      {cracky = 2, oddly_breakable_by_hand = 0, flammable = 0},
       {"naturalbiomes_bambooforest_rock_brick.png"},
       S("Bamboo Brick Stair"),
       S("Bamboo Brick Slab"),
@@ -35,7 +35,7 @@ local S = minetest.get_translator("naturalbiomes")
     --[[stairs.register_stair_and_slab(
       "naturalbiomes_beach_rock_brick",
       "naturalbiomes:beach_brick",
-      {cracky = 1, oddly_breakable_by_hand = 0, flammable = 0},
+      {cracky = 2, oddly_breakable_by_hand = 0, flammable = 0},
       {"naturalbiomes_beach_rock_brick.png"},
       S("Beach Brick Stair"),
       S("Beach Brick Slab"),
@@ -46,7 +46,7 @@ local S = minetest.get_translator("naturalbiomes")
     stairs.register_stair_and_slab(
       "naturalbiomes_mediterran_rock_brick",
       "naturalbiomes:med_brick",
-      {cracky = 1, oddly_breakable_by_hand = 0, flammable = 0},
+      {cracky = 2, oddly_breakable_by_hand = 0, flammable = 0},
       {"naturalbiomes_mediterran_rock_brick.png"},
       S("Med Brick Stair"),
       S("Med Brick Slab"),
@@ -57,7 +57,7 @@ local S = minetest.get_translator("naturalbiomes")
     stairs.register_stair_and_slab(
       "naturalbiomes_outback_rock_brick",
       "naturalbiomes:outback_brick",
-      {cracky = 1, oddly_breakable_by_hand = 0, flammable = 0},
+      {cracky = 2, oddly_breakable_by_hand = 0, flammable = 0},
       {"naturalbiomes_outback_rock_brick.png"},
       S("Outback Brick Stair"),
       S("Outback Brick Slab"),
