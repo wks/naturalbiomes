@@ -366,6 +366,13 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 2, y = pos.y - 0, z = pos.z - 2}, modpath.."/schematics/naturalbiomes_bushland_blackberrybush.mts", "0", nil, false)
 end 
 
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:bushland_blackberrybush_sapling", grow_new_blackberry_bush, "soil"},
+})
+end
+
+
 	minetest.register_decoration({
 		deco_type = "schematic",
 		place_on = {"naturalbiomes:bushland_bushlandlitter"},
@@ -555,6 +562,12 @@ local function grow_new_wildrose_bush(pos)
 minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 1, y = pos.y - 0, z = pos.z - 1}, modpath.."/schematics/naturalbiomes_bushland_wildrosebush.mts", "0", nil, false)
 end 
+
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:bushland_wildrosebush_sapling", grow_new_wildrose_bush, "soil"},
+})
+end
 
 	minetest.register_decoration({
 		deco_type = "schematic",
@@ -748,6 +761,12 @@ local function grow_new_hazelnut_bush(pos)
 minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 3, y = pos.y - 0, z = pos.z - 3}, modpath.."/schematics/naturalbiomes_bushland_hazelnutbush.mts", "0", nil, false)
 end 
+
+if minetest.get_modpath("bonemeal") then
+bonemeal:add_sapling({
+	{"naturalbiomes:bushland_hazelnutbush_sapling", grow_new_hazelnut_bush, "soil"},
+})
+end
 
 	minetest.register_decoration({
 		deco_type = "schematic",
@@ -976,6 +995,14 @@ minetest.register_craftitem("naturalbiomes:hazelnut_cracked", {
 	groups = {food = 1, flammable = 2},
 })
 
+minetest.register_craft({
+	output = "naturalbiomes:hazelnut_cracked",
+type = "shapeless",
+	recipe = 
+		{"naturalbiomes:hazelnut", "group:stone"}
+})
+
+
 xpanes.register_pane("hazelnut_pane", {
 	description = S("Hazelnut Woven Fence"),
 	textures = {"naturalbiomes_bushland_hazelnut_fence.png", "", "naturalbiomes_bushland_hazelnut_fence.png"},
@@ -988,3 +1015,21 @@ recipe = {
 		{"naturalbiomes:bushland_hazelnut_stem", "naturalbiomes:bushland_hazelnut_stem", "naturalbiomes:bushland_hazelnut_stem"}
 	}
 })
+
+if minetest.get_modpath("bonemeal") then
+	bonemeal:add_deco({
+		{"naturalbiomes:bushland_bushlandlitter", {"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2", "naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4", "naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6", "naturalbiomes:bushland_grass7"}, {}}
+	})
+end
+
+if minetest.get_modpath("bonemeal") then
+	bonemeal:add_deco({
+		{"naturalbiomes:bushland_bushlandlitter2", {"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2", "naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4", "naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6", "naturalbiomes:bushland_grass7"}, {}}
+	})
+end
+
+if minetest.get_modpath("bonemeal") then
+	bonemeal:add_deco({
+		{"naturalbiomes:bushland_bushlandlitter3", {"naturalbiomes:bushland_grass", "naturalbiomes:bushland_grass2", "naturalbiomes:bushland_grass3", "naturalbiomes:bushland_grass4", "naturalbiomes:bushland_grass5", "naturalbiomes:bushland_grass6", "naturalbiomes:bushland_grass7"}, {}}
+	})
+end
