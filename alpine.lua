@@ -110,11 +110,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 5, y = pos.y - 0, z = pos.z - 5}, modpath.."/schematics/naturalbiomes_alpine_pine1_0_90.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:alppine1_sapling", grow_new_alppine1_tree, "soil"},
 })
-end
+end)
 
 -- Pine1 trunk
 minetest.register_node("naturalbiomes:alppine1_trunk", {
@@ -284,11 +284,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 3, y = pos.y - 0, z = pos.z - 3}, modpath.."/schematics/naturalbiomes_alpine_pine2_0_90.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:alppine2_sapling", grow_new_alppine2_tree, "soil"},
 })
-end
+end)
 
 -- Pine2 trunk
 minetest.register_node("naturalbiomes:alppine2_trunk", {
@@ -458,11 +458,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 2, y = pos.y - 0, z = pos.z - 2}, modpath.."/schematics/naturalbiomes_alpine_cowberrybush.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:alpine_cowberrybush_sapling", grow_new_outback_bush, "soil"},
 })
-end
+end)
 
 minetest.register_node("naturalbiomes:alpine_cowberrybush_stem", {
 	description = S("Cowberry Bush Stem"),
@@ -803,8 +803,8 @@ minetest.register_node("naturalbiomes:alpine_edelweiss", {
 		decoration = "default:snow",
 	})
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 	bonemeal:add_deco({
 		{"naturalbiomes:alpine_litter", {"naturalbiomes:alpine_edelweiss", "naturalbiomes:alpine_dandelion", "naturalbiomes:alpine_grass3", "naturalbiomes:alpine_grass2", "naturalbiomes:alpine_grass1", "naturalbiomes:alpine_mushroom"}, {}}
 	})
-end
+end)

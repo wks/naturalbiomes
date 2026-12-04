@@ -72,11 +72,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 5, y = pos.y - 0, z = pos.z - 5}, modpath.."/schematics/naturalbiomes_olive_tree2_0_90.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:olive_sapling", grow_new_olive_tree, "soil"},
 })
-end
+end)
 
 -- olive trunk
 minetest.register_node("naturalbiomes:olive_trunk", {
@@ -261,11 +261,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 9, y = pos.y - 0, z = pos.z - 8}, modpath.."/schematics/naturalbiomes_med_pinetree_0_90.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:pine_sapling", grow_new_pine_tree, "soil"},
 })
-end
+end)
 
 -- pine trunk
 minetest.register_node("naturalbiomes:pine_trunk", {
@@ -463,11 +463,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 2, y = pos.y - 0, z = pos.z - 2}, modpath.."/schematics/naturalbiomes_cypress_0_90.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:med_bush_sapling", grow_new_cypress_tree, "soil"},
 })
-end
+end)
 
 	minetest.register_decoration({
 		name = "naturalbiomes:med_bush",
@@ -835,9 +835,9 @@ minetest.register_node("naturalbiomes:olives", {
 	end
 })
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 	bonemeal:add_deco({
 		{"naturalbiomes:mediterran_litter", {"naturalbiomes:med_flower1", "naturalbiomes:med_flower2", "naturalbiomes:med_flower3", "naturalbiomes:med_grass1", "naturalbiomes:med_grass2"}, {}}
 	})
-end
+end)
 

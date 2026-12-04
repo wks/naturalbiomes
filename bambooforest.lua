@@ -48,12 +48,6 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 3, y = pos.y - 0, z = pos.z - 3}, modpath.."/schematics/naturalbiomes_bambootree_large_0_270.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
-bonemeal:add_sapling({
-	{"naturalbiomes:bamboo_sapling", grow_new_bamboo_tree, "soil"},
-})
-end
-
 -- bamboo trunk
 minetest.register_node("naturalbiomes:bamboo_trunk", {
 	description = S("Bamboo Trunk"),
@@ -381,11 +375,6 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 4, y = pos.y - 0, z = pos.z - 3}, modpath.."/schematics/naturalbiomes_banana_palm_0_90.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
-bonemeal:add_sapling({
-	{"naturalbiomes:banana_sapling", grow_new_banana_tree, "soil"},
-})
-end
 
 -- banana trunk
 minetest.register_node("naturalbiomes:banana_trunk", {
@@ -554,9 +543,3 @@ minetest.register_decoration({
 	flags = "place_center_x, place_center_z",
 	rotation = "random",
 })
-
-if minetest.get_modpath("bonemeal") then
-	bonemeal:add_deco({
-		{"naturalbiomes:bambooforest_litter", {"naturalbiomes:smallbamboo", "naturalbiomes:bambooforest_groundgrass", "naturalbiomes:bambooforest_groundgrass2"}, {}}
-	})
-end

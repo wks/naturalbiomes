@@ -143,11 +143,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 4, y = pos.y - 0, z = pos.z - 4}, modpath.."/schematics/naturalbiomes_cocopalm_tree_0_270.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:palm_sapling", grow_new_palm_tree, "soil"},
 })
-end
+end)
 
 -- palm trunk
 minetest.register_node("naturalbiomes:palm_trunk", {
@@ -331,11 +331,11 @@ minetest.remove_node(pos)
 	minetest.place_schematic({x = pos.x - 1, y = pos.y - 0, z = pos.z - 1}, modpath.."/schematics/naturalbiomes_beach_bush_0_270.mts", "0", nil, false)
 end 
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:beach_bush_sapling", grow_new_palm_bush, "soil"},
 })
-end
+end)
 
 
 	minetest.register_decoration({
@@ -678,9 +678,9 @@ minetest.register_craft({
 	recipe = {"naturalbiomes:coconut_slice", "naturalbiomes:coconut_slice", "naturalbiomes:coconut_slice"}
 })
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 	bonemeal:add_deco({
 		{"naturalbiomes:palmbeach_sand", {"naturalbiomes:palmbeach_grass1", "naturalbiomes:palmbeach_grass2", "naturalbiomes:palmbeach_grass3"}, {}}
 	})
-end
+end)
 

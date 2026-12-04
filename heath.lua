@@ -518,11 +518,11 @@ minetest.remove_node(pos)
 
 end
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:willow_sapling", grow_new_willow_tree, "soil"},
 })
-end
+end)
 
 -- willow trunk
 minetest.register_node("naturalbiomes:heath_willow_trunk", {
@@ -725,11 +725,11 @@ minetest.remove_node(pos)
 
 end
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:juniper_sapling", grow_new_juniper_tree, "soil"},
 })
-end
+end)
 
 -- juniper trunk
 minetest.register_node("naturalbiomes:heath_juniper_trunk", {
@@ -902,11 +902,11 @@ minetest.remove_node(pos)
 
 end
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 bonemeal:add_sapling({
 	{"naturalbiomes:birch_sapling", grow_new_birch_tree, "soil"},
 })
-end
+end)
 
 -- birch trunk
 minetest.register_node("naturalbiomes:heath_birch_trunk", {
@@ -1206,14 +1206,12 @@ minetest.register_node("naturalbiomes:heatherflower4node", {
 	    sounds = default.node_sound_leaves_defaults(),
     })
 
-if minetest.get_modpath("bonemeal") then
+naturalbiomes.register_on_bonemeal_loaded(function()
 	bonemeal:add_deco({
 		{"naturalbiomes:heath_litter", {"naturalbiomes:heath_grass", "naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3", "naturalbiomes:heatherflower", "naturalbiomes:heatherflower2", "naturalbiomes:heatherflower3", "naturalbiomes:heatherflower4", "naturalbiomes:swampgrass", "naturalbiomes:swampgrass2"}, {}}
 	})
-end
 
-if minetest.get_modpath("bonemeal") then
 	bonemeal:add_deco({
 		{"naturalbiomes:heath_litter2", {"naturalbiomes:heath_grass", "naturalbiomes:heath_grass2", "naturalbiomes:heath_grass3", "naturalbiomes:heatherflower", "naturalbiomes:heatherflower2", "naturalbiomes:heatherflower3", "naturalbiomes:heatherflower4"}, {}}
 	})
-end
+end)
